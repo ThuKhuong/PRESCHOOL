@@ -1,0 +1,315 @@
+{
+  "name": "Mới",
+  "created_at": "2025-11-13T10:10:07.005Z",
+  "data": {
+    "user": [
+      {
+        "id": 1,
+        "email": "admin@example.com",
+        "password": "$2a$06$wQvGeFe06hZ2b8E7OQuj7OtGBzo8mkM./o54Lia5e8G4i/jQulxIC",
+        "role": "admin",
+        "name": "Quản trị viên",
+        "phone": "0914000001",
+        "status": 1,
+        "created_at": "2025-11-12T10:13:09.743Z"
+      },
+      {
+        "id": 2,
+        "email": "teacher1@example.com",
+        "password": "$2a$06$YUREKKolrH5DmVFHUzFOn.I30VPRXV/7fdjG1zzYVUDwQ6utJvA5S",
+        "role": "teacher",
+        "name": "Cô Lan",
+        "phone": "0914000002",
+        "status": 1,
+        "created_at": "2025-11-12T10:13:09.743Z"
+      },
+      {
+        "id": 3,
+        "email": "parent1@example.com",
+        "password": "$2a$06$E.dxpvo/cJw44/1strovpOzMO6hQTL6EZDqq8HKUxXWLEO.V32ZCm",
+        "role": "parent",
+        "name": "Anh Minh",
+        "phone": "0914000003",
+        "status": 1,
+        "created_at": "2025-11-12T10:13:09.743Z"
+      },
+      {
+        "id": 4,
+        "email": "accountant1@example.com",
+        "password": "$2a$06$Pe7JECprN5DeXQozQIuTOO2X6HFNovo41I0D5UABIedb7n3tf0CS.",
+        "role": "accountant",
+        "name": "Cô Hương",
+        "phone": "0914000004",
+        "status": 1,
+        "created_at": "2025-11-12T10:13:09.743Z"
+      },
+      {
+        "id": 7,
+        "email": "hanh@gmail.com",
+        "password": "$2b$10$Lftjq3O4K76gtnGMOPShmem.i.5O.ddoUQFxJgdmwolP/NWXY3F6C",
+        "role": "teacher",
+        "name": "Cô Hạnh",
+        "phone": "0",
+        "status": 1,
+        "created_at": "2025-11-13T01:18:33.003Z"
+      }
+    ],
+    "child": [
+      {
+        "id": 1,
+        "full_name": "Bé An",
+        "birth_date": "2020-05-13T17:00:00.000Z",
+        "gender": 1,
+        "health_notes": "Không dị ứng",
+        "photo": null,
+        "created_at": "2025-11-12T10:13:09.743Z"
+      }
+    ],
+    "parent_child": [
+      {
+        "id": 1,
+        "child_id": 1,
+        "parent_id": 3,
+        "relation": "father"
+      }
+    ],
+    "classroom": [
+      {
+        "id": 1,
+        "name": "Lớp Lá 1",
+        "grade": "lá",
+        "school_year": "2024-2025",
+        "capacity": 25,
+        "homeroom_teacher_id": 2,
+        "created_at": "2025-11-12T10:13:09.743Z"
+      },
+      {
+        "id": 2,
+        "name": "Lớp Lá 2",
+        "grade": "lá",
+        "school_year": "2025-2027",
+        "capacity": 25,
+        "homeroom_teacher_id": 7,
+        "created_at": "2025-11-13T01:29:59.778Z"
+      }
+    ],
+    "enrollment": [
+      {
+        "id": 1,
+        "classroom_id": 1,
+        "child_id": 1,
+        "enrolled_at": "2024-08-30T17:00:00.000Z",
+        "status": 1
+      }
+    ],
+    "attendance": [
+      {
+        "id": 1,
+        "classroom_id": 1,
+        "child_id": 1,
+        "date": "2025-11-11T17:00:00.000Z",
+        "checkin_at": "2025-11-12T02:13:09.743Z",
+        "checkout_at": "2025-11-12T10:13:09.743Z",
+        "status": 1,
+        "note": "Đi học đúng giờ",
+        "proof_photo": null
+      }
+    ],
+    "daily_log": [
+      {
+        "id": 1,
+        "child_id": 1,
+        "date": "2025-11-11T17:00:00.000Z",
+        "meals": "Ăn hết suất",
+        "nap_minutes": 90,
+        "toilet_notes": "Bình thường",
+        "health_status": "Khỏe mạnh",
+        "teacher_note": "Rất ngoan"
+      }
+    ],
+    "activity": [
+      {
+        "id": 1,
+        "classroom_id": 1,
+        "title": "Vẽ tranh ngoài trời",
+        "description": "Hoạt động mỹ thuật",
+        "start_at": "2024-10-09T19:00:00.000Z",
+        "end_at": "2024-10-09T20:30:00.000Z",
+        "created_by": 2,
+        "created_at": "2025-11-12T10:13:09.743Z"
+      }
+    ],
+    "activity_participation": [
+      {
+        "id": 1,
+        "activity_id": 1,
+        "child_id": 1,
+        "status": 2,
+        "rating": 5,
+        "note": "Tham gia đầy đủ"
+      }
+    ],
+    "tuition_item": [
+      {
+        "id": 1,
+        "code": "FEE01",
+        "name": "Học phí tháng",
+        "unit_price": "1500000.00",
+        "charge_type": 1,
+        "applicable_grade": "lá"
+      }
+    ],
+    "invoice": [
+      {
+        "id": 1,
+        "child_id": 1,
+        "period_month": 10,
+        "period_year": 2024,
+        "status": 2,
+        "total_amount": "1500000.00",
+        "issued_at": "2025-11-12T10:13:09.743Z"
+      }
+    ],
+    "invoice_line": [
+      {
+        "id": 1,
+        "invoice_id": 1,
+        "tuition_item_id": 1,
+        "quantity": "1.00",
+        "unit_price": "1500000.00",
+        "amount": "1500000.00"
+      }
+    ],
+    "payment": [
+      {
+        "id": 1,
+        "invoice_id": 1,
+        "paid_at": "2025-11-12T10:13:09.743Z",
+        "method": "cash",
+        "amount": "1500000.00",
+        "receipt_no": "RCPT001"
+      }
+    ],
+    "food": [
+      {
+        "id": 1,
+        "name": "Cơm trắng",
+        "unit": "g"
+      }
+    ],
+    "nutrition_ref": [
+      {
+        "id": 1,
+        "food_id": 1,
+        "energy_kcal": "130.00",
+        "protein_g": "2.40",
+        "fat_g": "0.30",
+        "carb_g": "28.00",
+        "calcium_mg": "10.00",
+        "iron_mg": "0.10",
+        "vitamin_c_mg": "0.00"
+      }
+    ],
+    "recipe": [
+      {
+        "id": 1,
+        "name": "Cơm thịt băm",
+        "instructions": "Nấu cơm, xào thịt băm, trộn cùng rau."
+      }
+    ],
+    "recipe_ingredient": [
+      {
+        "id": 1,
+        "recipe_id": 1,
+        "food_id": 1,
+        "amount_per_child": "200.00"
+      }
+    ],
+    "menu": [
+      {
+        "id": 1,
+        "date": "2025-11-11T17:00:00.000Z",
+        "meal_type": 2,
+        "recipe_id": 1
+      }
+    ],
+    "asset": [
+      {
+        "id": 1,
+        "code": "AST001",
+        "name": "Bàn học trẻ em",
+        "category": "Nội thất",
+        "purchase_date": "2023-08-30T17:00:00.000Z",
+        "unit_cost": "500000.00",
+        "status": 1
+      },
+      {
+        "id": 2,
+        "code": "AST002",
+        "name": "Ghế ngồi",
+        "category": "Nội thất",
+        "purchase_date": "2025-11-11T17:00:00.000Z",
+        "unit_cost": "110000.00",
+        "status": 1
+      },
+      {
+        "id": 3,
+        "code": "AST003",
+        "name": "Bảng",
+        "category": "Nội thất",
+        "purchase_date": "2025-11-11T17:00:00.000Z",
+        "unit_cost": "330000.00",
+        "status": 1
+      },
+      {
+        "id": 4,
+        "code": "AST005",
+        "name": "ffee",
+        "category": "Nội thất",
+        "purchase_date": "2025-11-11T17:00:00.000Z",
+        "unit_cost": "45555.00",
+        "status": 1
+      }
+    ],
+    "asset_allocation": [
+      {
+        "id": 2,
+        "asset_id": 3,
+        "classroom_id": 1,
+        "assigned_at": "2025-11-12T10:00:00.000Z",
+        "note": null
+      }
+    ],
+    "maintenance": [
+      {
+        "id": 3,
+        "asset_id": 3,
+        "maintained_at": "2025-11-12T17:00:00.000Z",
+        "description": "hh",
+        "cost": "777778.00"
+      }
+    ],
+    "notification": [
+      {
+        "id": 1,
+        "to_user_id": 3,
+        "title": "Thông báo học phí",
+        "body": "Học phí tháng 10 đã được phát hành.",
+        "created_at": "2025-11-12T10:13:09.743Z",
+        "read_at": null
+      }
+    ],
+    "email_queue": [
+      {
+        "id": 1,
+        "to_email": "parent1@example.com",
+        "subject": "Thông báo học phí",
+        "body": "Học phí tháng 10/2024 là 1.500.000đ",
+        "scheduled_at": "2025-11-12T10:13:09.743Z",
+        "sent_at": null,
+        "status": 0,
+        "error": null
+      }
+    ]
+  }
+}
